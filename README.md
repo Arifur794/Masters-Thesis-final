@@ -13,7 +13,7 @@ README.md
 Masters-Thesis-final
 Masters-Thesis-final is a master's thesis project focused on evaluating whether machine learning models can predict NBA betting outcomes more accurately than sportsbook lines. The project will compare model predictions against market benchmarks using historical NBA data, betting lines, and game outcomes.
 
-Research Question
+Research Question:
 Can machine learning models produce NBA betting outcome predictions that outperform sportsbook lines under consistent evaluation criteria?
 
 Planned Phases
